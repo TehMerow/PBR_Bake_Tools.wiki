@@ -2,7 +2,7 @@
 
 This addon has a somewhat simple but important to follow workflow. if the initial steps aren't follow correctly it could throw errors or not work at all
 
-## installation 
+## Installation 
 
 - Navigate to the release page on this repository then download the latest release
 - go to blender preferences > addons > click on install
@@ -74,3 +74,15 @@ This node is important because it's used to automatically connect the inputs to 
 When using this node it's important to connect/copy all of your Principled inputs to the the corresponding inputs of this node
 
 The Normal map input requires a *Normal Map* or *Bump Map* node attached to it
+
+## PBR Bake Section
+
+Once you have completed the steps above, it's time to bake some textures.
+1. To Bake, select the texture node you wish to bake, ie. base color and then click the button corresponding to the texture you wish to bake, ie Bake Base color
+2. When that completes continue to the next node and repeat the previous step with each remaining node
+3. make sure to save each texture when you've baked them
+
+## Conclusion
+That's it. It might not be as nice as a one button solution but to me it feels much better than the old slow method that we've been using.
+
+Have fun baking!
