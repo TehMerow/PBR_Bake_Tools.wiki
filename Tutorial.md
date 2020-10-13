@@ -96,6 +96,10 @@ Once you have completed the steps above, it's time to bake some textures.
 2. When that completes continue to the next node and repeat the previous step with each remaining node
 3. make sure to save each texture when you've baked them
 
+#### Mini Video to visualize the process
+
+![](https://raw.githubusercontent.com/TehMerow/PBR_Bake_Tools/main/images/process.webp)
+
 ## Conclusion
 That's it. It might not be as nice as a one button solution but to me it feels much better than the old slow method that we've been using.
 
