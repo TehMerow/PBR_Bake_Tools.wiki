@@ -8,3 +8,5 @@ Here you will find a getting started tutorial and other tutorials
 
 
 # Extra Tutorials
+
+[Masking with Vertex Colors](https://github.com/TehMerow/PBR_Bake_Tools/wiki/Masking-With-Vertex-colors)
