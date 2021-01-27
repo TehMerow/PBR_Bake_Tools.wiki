@@ -15,3 +15,5 @@
 # Miscellaneous 
 
 [Using ORM](https://github.com/TehMerow/PBR_Bake_Tools/wiki/Using-ORM)
+
+[Saving Textures](https://github.com/TehMerow/PBR_Bake_Tools/wiki/Saving-Textures)
