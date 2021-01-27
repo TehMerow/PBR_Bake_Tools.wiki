@@ -1,4 +1,4 @@
-# Welcome to the PBR_Bake_Tools wiki!
+# Welcome to the PBR Bake Tools Wiki!
 
 Here you will find a getting started tutorial and other tutorials
 
