@@ -18,3 +18,5 @@ Here you will find a getting started tutorial and other tutorials
 # Miscellaneous 
 
 [Using ORM](https://github.com/TehMerow/PBR_Bake_Tools/wiki/Using-ORM)
+
+[Saving Textures](https://github.com/TehMerow/PBR_Bake_Tools/wiki/Saving-Textures)
