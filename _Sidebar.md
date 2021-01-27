@@ -4,7 +4,7 @@
 
 [Getting Started](https://github.com/TehMerow/PBR_Bake_Tools/wiki/Tutorial)
 
-# Tutorials
+# Extra Tutorials 
 
 [Masking with Vertex Colors](https://github.com/TehMerow/PBR_Bake_Tools/wiki/Masking-With-Vertex-colors)
 
