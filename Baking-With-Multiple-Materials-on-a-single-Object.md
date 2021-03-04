@@ -17,3 +17,5 @@
 This process is fairly similar to the vanilla texture baking process in Blender when dealing with multiple materials. The addon speeds up the process a small amount but not by much
 
 This is why it is recommend to use multiple textures to have multiple 'materials' in one object with vertex masking which is covered in the [Masking With Vertex Colors Tutorial](https://github.com/TehMerow/PBR_Bake_Tools/wiki/Masking-With-Vertex-colors)
+
+Or [Baking from Selected Object to Active Object](https://github.com/TehMerow/PBR_Bake_Tools/wiki/Baking-from-one-Object-to-another-with-%22Selective-to-Active%22) This process also allows you to bake from a higher poly object to a lower poly object and bake the normals from high poly to low poly
